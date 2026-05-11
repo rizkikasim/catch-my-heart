@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Catch My Heart</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- START SCREEN -->
+  <div id="startScreen" class="screen active">
+
+    <h1>
+      Main kuy ❤️
+    </h1>
+
+    <button id="startBtn">
+      Start
+    </button>
+
+  </div>
+
+  <!-- GAME SCREEN -->
+  <div id="gameScreen" class="screen">
+
+    <div class="top-bar">
+
+      <span>
+        Score:
+        <span id="score">0</span>/10
+      </span>
+
+      <div class="progress-container">
+        <div id="progressBar"></div>
+      </div>
+
+    </div>
+
+    <div id="gameArea">
+
+      <div id="player">
+        🧺
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- END SCREEN -->
+  <div id="endScreen" class="screen">
+
+    <div id="giftBox">
+      🎁
+    </div>
+
+    <h2 id="tapText">
+      tap 3x
+    </h2>
+
+    <div id="surpriseContent">
+
+      <img src="YOU.jpeg" class="photo">
+
+      <h1>You see spesial person in my hert ❤️</h1>
+      <p>aseeek</p>
+
+      <p id="typewriter"></p>
+
+    </div>
+
+    <button onclick="location.reload()">
+      Main Lagi
+    </button>
+
+  </div>
+
+  <!-- MUSIC -->
+  <audio id="bgMusic" loop>
+    <source src="music.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- SOUND EFFECT -->
+  <audio id="heartSound">
+    <source src="heart.mp3" type="audio/mp3">
+  </audio>
+
+  <audio id="bombSound">
+    <source src="bomb.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- CONFETTI -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
