@@ -24,8 +24,11 @@ let score = 0
 let playerX = window.innerWidth / 2
 let tapCount = 0
 
+const restartBtn =
+document.getElementById("restartBtn")
+
 const message =
-"makasih sudah maen mwhehehe ❤️"
+"MAKASI SUDAH BERMAIN :3 ❤️"
 
 let index = 0
 
@@ -288,8 +291,8 @@ function startGame(){
 
 }
 
-// GIFT TAP
-giftBox.addEventListener("click", () => {
+// TAP DIMANA AJA
+endScreen.addEventListener("click", () => {
 
   tapCount++
 
@@ -311,12 +314,17 @@ giftBox.addEventListener("click", () => {
 
   if(tapCount == 2){
 
-    tapText.innerText = "sekali lagi 👀"
+    tapText.innerText = "lagi pwiss "
 
   }
 
   // OPEN GIFT
   if(tapCount >= 3){
+
+    // STOP SPAM
+    if(surpriseContent.style.display === "flex"){
+      return
+    }
 
     // CONFETTI
     confetti({
@@ -335,6 +343,8 @@ giftBox.addEventListener("click", () => {
     tapText.style.display = "none"
 
     surpriseContent.style.display = "flex"
+
+    restartBtn.style.display = "block"
 
     startTyping()
 

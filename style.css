@@ -114,7 +114,8 @@ button{
 #player{
   position:absolute;
 
-  bottom:20px;
+  bottom:90px;
+
   left:50%;
 
   transform:translateX(-50%);
@@ -196,11 +197,14 @@ button{
   margin-bottom:20px;
 }
 
+/* END SCREEN */
+#endScreen{
+  cursor:pointer;
+}
+
 /* GIFT BOX */
 #giftBox{
   font-size:120px;
-
-  cursor:pointer;
 
   transition:0.2s;
 }
@@ -287,4 +291,8 @@ button{
     transform:translateY(-30px) scale(2);
   }
 
+}
+
+#restartBtn{
+  display:none;
 }
